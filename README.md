@@ -1,4 +1,4 @@
-**_ Personal Portfolio Website_**
+**_Personal Portfolio Website_**
 
 A modern personal portfolio website built using HTML, CSS, and Python Flask to showcase my skills, projects, and professional profiles.
 The website also includes a contact form with automated email functionality, allowing visitors to send messages directly from the site. This portfolio highlights my work and interests in Data Analytics, Software Development, and Project Management.
@@ -93,4 +93,4 @@ _**Future Improvements**_
 _~ Kenuli Bulathsinghela_
 - Email: kenulibulathsinghela@gmail.com
 - LinkedIn: https://linkedin.com/in/kenulibulathsinghela
-- GitHub: https://github.com/CodeBook666
+- GitHub: https://github.com/KenuliBulathsinghela
